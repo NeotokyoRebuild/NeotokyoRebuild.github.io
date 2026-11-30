@@ -16,7 +16,6 @@ author(s): kinoko
 * Improved blood splatter consistency
 * Various audio fixes related to players and water
 * Fixed the player spawn distribution bias
-* Fixed player suicides not giving assist points
 * Fixed bullets rendering new tracers when penetrating a surface 
 * Added toggle options for crouching and sprinting
  
@@ -40,16 +39,13 @@ author(s): kinoko
 ## HUD fixes/changes/additions
 * Fixed the friendly fire warning crosshair being shown whilst hipfiring when the player has the hipfire crosshair disabled 
 * Fixed the squad list breaking when a player was using a name consisting of whitespace characters
-* Changing the `cl_neo_squad_hud_avatar_size` value now updates star texture sizes immediately
 * Fixed corner textures overlapping
  
 ## UI fixes/changes/additions
-* Slightly adjusted the UI for spectators
 * Various MP3 player related fixes and tweaks
 
 ## Mapping related fixes/changes/additions
 * Added basic I/O for mappers on objective spawn points
-* Fixed `env_sun` being hidden when under the centre of view
 
 ## General fixes/changes/additions
 * Fixed a `neo_npc_targetsystem` related crash 
@@ -57,9 +53,6 @@ author(s): kinoko
 * Added free roaming to demos when a demo is paused
 * Fixed missing script sound entries for VPK build 
 * Removed the ground glide when noclipping
-* Various changes for a smoother demo watching experience
-* Fixed `spec_next` and `spec_prev` not skipping dead players in demos
-* Fixed listen servers not being able to start demo recordings
+* Fixed listen servers not being able to start automatic demo recordings
 * Fixed SRCDS failing to read client cvar defaults 
 * Changed the lightbulb in the server room on Rise
-
