@@ -1,0 +1,122 @@
+title: Alpha v30.0 to Alpha v36.0 Release Notes
+summary: Release notes from NEOTOKYO;REBUILD Alpha v30.0 to Alpha v36.0 Release Notes
+author(s): kinoko
+
+
+# Alpha v30.0 to Alpha v36.0 Release Notes
+2026-12-02 kinoko
+
+* [Download v36.0-alpha build](https://github.com/NeotokyoRebuild/neo/releases/tag/v36.0-alpha)
+* [Install NT;RE (client)](/guide/install/)
+* [GitHub Issues (Bug reports and feature requests)](https://github.com/NeotokyoRebuild/neo/issues)
+
+## Gameplay fixes/changes/additions
+* Weapons can now be picked up by pressing the use key
+* Weapons are now reloaded at the last reload click instead of them being reloaded only when the animation is fully finished. This diverts from parity.
+* Smokes no longer obscure vision in thermal vision more than they do in OGNT
+* Added opt-in "true" ADS mode. Work in progress, doesn't replace the original aiming style.
+* Aim punch is now server side
+* Fixed an issue related to the players yaw when leaning
+* Fixed player animation related issues
+* Fixed an issue where players were able teleport when touching `prop_physics_override` props.
+* Fixed players being able to warp through walls when touching some physics objects
+* Improved footstep consistency
+* Fixed footstep sounds playing from an unset origin
+* Fixed dead players making footstep sounds
+* Fixed issues related to players and water
+* Fixed shooting canceling out aim punch when view kick is disabled
+* Fixed vision mode prediction on high ping
+* Fixed the wrong `FL_ONGROUND` flag on player spawn
+* Turning off the vision mode now plays a sound
+* Added a separate sound channel for vision sounds
+* The distance from the cap zone is now shown as the distance from the cap radius rather than the origin
+* Fixed a reload exploit related to the Tachi and Milso
+* Fixed players stacking on the same spawn at match start
+* Fixed the ghost pickup sound not playing on its own special channel
+* Player's momentum is now carried into their ragdoll when dead
+* Few animation related fixes 
+* Various fixes and improvements
+
+* Added configurable class limits. These are off by default.
+
+* `sv_neo_class_limit_recon` Maximum number of Recon class players per team. Class is completely disabled if set to 0. (Default: -1)
+* `sv_neo_class_limit_assault` Maximum number of Assault class players per team. Class is completely disabled if set to 0. (Default: -1)
+* `sv_neo_class_limit_support` Maximum number of Support class players per team. Class is completely disabled if set to 0. (Default: -1)
+
+* Added hitbox group penetration. Off by default.
+
+* `sv_neo_hitboxgroup_pen` When hitting outer limbs, do a second trace against head, chest and stomach (Default: 0)
+
+
+* Added new server side commands for restoring XP and score of players and teams
+* Added a debugging cheat `cvar sv_neo_wep_xp_override` for testing XP-gated weapon behavior without grinding XP
+* Added a server-side experimental timing based jump buffer command. Disabled by default
+
+## Gamemode fixes/changes/additions
+* Added the Attack/Defend gamemode. Team-based gamemode where the attackers win by capturing the ghost or eliminating the defenders whilst defenders win by eliminating the attackers or by timeout. 
+* Added cheat commands to pin the Ghost and JGR spawns to a specific spawn point
+* Deathmatch related fixes 
+* Replaced the .start command with .forcelive
+
+
+## Bot fixes/changes/additions
+* "Callouts" of a ghosting bot are now shown as red triangle pips in a player's compass
+* Bots will now move between cover when attacking
+* Bots will now place player pings when engaging with enemies
+* Bots will now visibly react to grenades when they are running for cover
+* Bots will now move to a vantage point before throwing their grenade
+* Bots will now swap for more powerful weapons
+* Bots can now loot weapons that they could not select on spawn due to class restrictions
+* Bots can now change their path based on the primary weapon they're using
+* Bots will now silently walk to ping waypoints if their commander had +walk engaged
+* Bots will now notify the player when leaving or joining a squad or when changing their squad star
+* Bots will no longer ping in non-teamplay modes
+* Bots that cannot capture the ghost will now patrol around
+* Lone bots will now wait near and search around the ghost for enemies
+* Players are now awarded assist points for the damage inflicted before death and bot spectator takeover
+* Fixed bots not being able to see the ghoster behind smoke
+* Fixed bots choosing empty weapon slots
+* Tons of bot related improvements and optimizations
+
+## Map related fixes/changes/additions
+* Added Apparatus to the game
+* Added soundscapes for apparatus
+
+## HUD fixes/changes/additions
+* Added a HUD element to display area callouts, should the area have one in its NavMesh
+* Added a command to display all nearby place names
+* Individual pellet damage is now counted in the damage report
+* Assisted suicides are now properly shown in the kill feed
+* Fixes to the damage report
+* Fixed the ammo panel's empty mag font and round size
+* Fixed the death icon logic 
+* HUD related improvements
+
+## UI fixes/changes/additions
+* Added a native spectator overlay
+* Added contextual hints when the player is hovering over most interactable objects
+* Fixed the amount of players showing up as X class on the players team in non-teamplay modes
+* Fixed chat messages starting with a quote losing their first and last character 
+* Fixed incorrect chat colors
+* SW cursor is now disabled by default
+* Tweaked contextual hint capitalization 
+* Scoreboard related fixes
+* NeoUI related changes and improvements
+* Spectator overlay related fixes
+* MP3 player related fixes
+
+## Mapping related fixes/changes/additions
+* Added support for NavMesh based callouts
+* Fixed capzones without a team key
+* Added toggles for cap zones
+* Added support for the `$lightmapwaterfog` water texture parameter. Requires water with this parameter to have a lightmap in order to work properly.
+* Fixed default Hammer config
+* Removed the 32-bit Hammer config 
+* Fixed a FGD error 
+
+## General fixes/changes/additions
+* Added a WIP Steam Audio based HRTF spatializer 
+* Reduced increased dedicated server build time
+* Various crashing related fixes
+* Various minor fixes and improvements
+* Inspected the vent system on Engage
