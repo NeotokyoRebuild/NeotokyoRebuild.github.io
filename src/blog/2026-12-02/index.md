@@ -15,8 +15,8 @@ author(s): kinoko
 * Weapons are now reloaded at the last reload click instead of them being reloaded only when the animation is fully finished. This diverts from parity.
 * Smokes no longer obscure vision in thermal vision more than they do in OGNT
 * Added opt-in "true" ADS mode. Work in progress, doesn't replace the original aiming style.
-* Aim punch is now server side
-* Fixed an issue related to the players yaw when leaning
+* Aim punch is now client side
+* Fixed an issue related to the players' yaw when leaning
 * Fixed player animation related issues
 * Fixed an issue where players were able teleport when touching `prop_physics_override` props.
 * Fixed players being able to warp through walls when touching some physics objects
@@ -49,14 +49,14 @@ author(s): kinoko
 
 
 * Added new server side commands for restoring XP and score of players and teams
-* Added a debugging cheat `cvar sv_neo_wep_xp_override` for testing XP-gated weapon behavior without grinding XP
+* Added a debugging cheat cvar `sv_neo_wep_xp_override` for testing XP-gated weapon behavior without grinding XP
 * Added a server-side experimental timing based jump buffer command. Disabled by default
 
 ## Gamemode fixes/changes/additions
 * Added the Attack/Defend gamemode. Team-based gamemode where the attackers win by capturing the ghost or eliminating the defenders whilst defenders win by eliminating the attackers or by timeout. 
 * Added cheat commands to pin the Ghost and JGR spawns to a specific spawn point
 * Deathmatch related fixes 
-* Replaced the .start command with .forcelive
+* Replaced the `.start` command with `.forcelive`
 
 
 ## Bot fixes/changes/additions
@@ -68,7 +68,7 @@ author(s): kinoko
 * Bots will now swap for more powerful weapons
 * Bots can now loot weapons that they could not select on spawn due to class restrictions
 * Bots can now change their path based on the primary weapon they're using
-* Bots will now silently walk to ping waypoints if their commander had +walk engaged
+* Bots will now silently walk to ping waypoints if their commander had `+walk` engaged
 * Bots will now notify the player when leaving or joining a squad or when changing their squad star
 * Bots will no longer ping in non-teamplay modes
 * Bots that cannot capture the ghost will now patrol around
@@ -79,8 +79,8 @@ author(s): kinoko
 * Tons of bot related improvements and optimizations
 
 ## Map related fixes/changes/additions
-* Added Apparatus to the game
-* Added soundscapes for apparatus
+* Added map Apparatus to the game
+* Added soundscapes for Apparatus
 
 ## HUD fixes/changes/additions
 * Added a HUD element to display area callouts, should the area have one in its NavMesh
@@ -95,10 +95,10 @@ author(s): kinoko
 ## UI fixes/changes/additions
 * Added a native spectator overlay
 * Added contextual hints when the player is hovering over most interactable objects
-* Fixed the amount of players showing up as X class on the players team in non-teamplay modes
+* Fixed the amount of players showing up as X class in the player's team in non-teamplay modes
 * Fixed chat messages starting with a quote losing their first and last character 
 * Fixed incorrect chat colors
-* SW cursor is now disabled by default
+* Software cursor is now disabled by default
 * Tweaked contextual hint capitalization 
 * Scoreboard related fixes
 * NeoUI related changes and improvements
@@ -112,11 +112,11 @@ author(s): kinoko
 * Added support for the `$lightmapwaterfog` water texture parameter. Requires water with this parameter to have a lightmap in order to work properly.
 * Fixed default Hammer config
 * Removed the 32-bit Hammer config 
-* Fixed a FGD error 
+* Fixed an FGD related error 
 
 ## General fixes/changes/additions
 * Added a WIP Steam Audio based HRTF spatializer 
-* Reduced increased dedicated server build time
+* Reduced dedicated server build time
 * Various crashing related fixes
 * Various minor fixes and improvements
 * Inspected the vent system on Engage
