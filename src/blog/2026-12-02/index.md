@@ -39,14 +39,13 @@ author(s): kinoko
 
 * Added configurable class limits. These are off by default.
 
-* `sv_neo_class_limit_recon` Maximum number of Recon class players per team. Class is completely disabled if set to 0. (Default: -1)
-* `sv_neo_class_limit_assault` Maximum number of Assault class players per team. Class is completely disabled if set to 0. (Default: -1)
-* `sv_neo_class_limit_support` Maximum number of Support class players per team. Class is completely disabled if set to 0. (Default: -1)
+* `sv_neo_class_limit_recon` - Maximum number of Recon class players per team. Class is completely disabled if set to 0. (Default: -1)
+* `sv_neo_class_limit_assault` - Maximum number of Assault class players per team. Class is completely disabled if set to 0. (Default: -1)
+* `sv_neo_class_limit_support` - Maximum number of Support class players per team. Class is completely disabled if set to 0. (Default: -1)
 
 * Added hitbox group penetration. Off by default.
 
-* `sv_neo_hitboxgroup_pen` When hitting outer limbs, do a second trace against head, chest and stomach (Default: 0)
-
+* `sv_neo_hitboxgroup_pen`- When hitting outer limbs, do a second trace against head, chest and stomach (Default: 0)
 
 * Added new server side commands for restoring XP and score of players and teams
 * Added a debugging cheat cvar `sv_neo_wep_xp_override` for testing XP-gated weapon behavior without grinding XP
@@ -57,7 +56,6 @@ author(s): kinoko
 * Added cheat commands to pin the Ghost and JGR spawns to a specific spawn point
 * Deathmatch related fixes 
 * Replaced the `.start` command with `.forcelive`
-
 
 ## Bot fixes/changes/additions
 * "Callouts" of a ghosting bot are now shown as red triangle pips in a player's compass
