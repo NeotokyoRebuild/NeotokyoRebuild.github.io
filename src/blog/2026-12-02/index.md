@@ -18,8 +18,7 @@ author(s): kinoko
 * Aim punch is now applied on your own client. This removes desyncs and fake blood splatter, but the flinch can arrive slightly late at high ping.
 * Fixed an issue related to the players' yaw when leaning
 * Fixed player animation related issues
-* Fixed an issue where players were able teleport when touching `prop_physics_override` props.
-* Fixed players being able to warp through walls when touching some physics objects
+* Fixed players being teleported or pushed through walls when touching certain physics props.
 * Improved footstep consistency
 * Fixed footstep sounds playing from an unset origin
 * Fixed dead players making footstep sounds
