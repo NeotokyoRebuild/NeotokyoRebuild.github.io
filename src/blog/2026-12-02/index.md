@@ -45,7 +45,8 @@ author(s): kinoko
 * Experimental: Added hitbox group penetration. Off by default.
   * `sv_neo_hitboxgroup_pen` hitbox group penetration. Shots that hit an arm or leg can now continue into the head, chest, or stomach behind it. (Default: 0)
 
-* Added new server side commands for restoring XP and score of players and teams
+* Added new server side commands for restoring XP and score of players and teams: `sv_neo_restore_xp`, `sv_neo_restore_session`, `sv_neo_restore_round_snapshot`
+* Removed `sv_neo_score_set_jinrai` and `sv_neo_score_set_nsf`
 * Added a debugging cheat cvar `sv_neo_wep_xp_override` for testing XP-gated weapon behavior without grinding XP
 * Experimental: Added timing-based jump buffering cvar.
   * `sv_neo_jumpbuffer` (Default: 0) 
