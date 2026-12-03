@@ -14,7 +14,7 @@ author(s): kinoko
 * Weapons can now be picked up by pressing the use key
 * Weapons are now reloaded at the last reload click instead of them being reloaded only when the animation is fully finished. This diverts from parity.
 * Smokes no longer obscure vision in thermal vision more than they do in OGNT
-* Added opt-in "true" ADS mode. Work in progress, doesn't replace the original aiming style.
+* Experimental: Added "true" ADS mode for the M41, M41S and MilSO. Try it with `cl_neo_ads 1` in the console. It changes the view only, and doesn't affect spread, FOV, nor movement speed. Work in progress.
 * Aim punch is now client side
 * Fixed an issue related to the players' yaw when leaning
 * Fixed player animation related issues
