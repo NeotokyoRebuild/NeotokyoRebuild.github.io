@@ -20,7 +20,7 @@ author(s): kinoko
 * Fixed player animation related issues
 * Fixed players being teleported or pushed through walls when touching certain physics props.
 * Improved footstep consistency
-* Fixed footstep sounds playing from an unset origin
+* Fixed an issue where footsteps would play on the wrong players or be missing entirely.
 * Fixed dead players making footstep sounds
 * Fixed issues related to players and water
 * Fixed shooting canceling out aim punch when view kick is disabled
