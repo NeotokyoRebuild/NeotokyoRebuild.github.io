@@ -27,7 +27,7 @@ author(s): kinoko
 * Fixed shooting canceling out aim punch when view kick is disabled
 * Fixed vision mode prediction on high ping
 * Fixed the wrong `FL_ONGROUND` flag on player spawn
-* Turning off the vision mode now plays a sound
+* Turning off the vision mode now plays a sound (only audible to the player)
 * Added a separate sound channel for vision sounds
 * The distance from the cap zone is now shown as the distance from the cap radius rather than the origin
 * Fixed a reload exploit related to the Tachi and Milso
