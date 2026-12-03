@@ -42,9 +42,8 @@ author(s): kinoko
   * `sv_neo_class_limit_assault` - Maximum number of Assault class players per team. (Default: -1)
   * `sv_neo_class_limit_support` - Maximum number of Support class players per team. (Default: -1)
 
-* Added hitbox group penetration. Off by default.
-
-* `sv_neo_hitboxgroup_pen`- When hitting outer limbs, do a second trace against head, chest and stomach (Default: 0)
+* Experimental: Added hitbox group penetration. Off by default.
+  * `sv_neo_hitboxgroup_pen` hitbox group penetration. Shots that hit an arm or leg can now continue into the head, chest, or stomach behind it. (Default: 0)
 
 * Added new server side commands for restoring XP and score of players and teams
 * Added a debugging cheat cvar `sv_neo_wep_xp_override` for testing XP-gated weapon behavior without grinding XP
