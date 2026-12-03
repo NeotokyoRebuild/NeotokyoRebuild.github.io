@@ -1,6 +1,6 @@
 title: Alpha v30.0 to Alpha v36.0 Release Notes
 summary: Release notes from NEOTOKYO;REBUILD Alpha v30.0 to Alpha v36.0 Release Notes
-author(s): kinoko
+author(s): kinoko, sunmachine, rain
 
 
 # Alpha v30.0 to Alpha v36.0 Release Notes
@@ -16,24 +16,23 @@ author(s): kinoko
 * Smokes no longer obscure vision in thermal vision more than they do in OGNT
 * Experimental: Added "true" ADS mode for the M41, M41S and MilSO. Try it with `cl_neo_ads 1` in the console. It changes the view only, and doesn't affect spread, FOV, nor movement speed. Work in progress.
 * Aim punch is now applied on your own client. This removes desyncs and fake blood splatter, but the flinch can arrive slightly late at high ping.
-* Fixed an issue related to the players' yaw when leaning
-* Fixed player animation related issues
+* Fixed an issue where the players legs would not turn towards their aim direction while leaning
+* Fixed a few player animation related issues, such as the Tachi and Milso not showing the slide locked back when empty
 * Fixed players being teleported or pushed through walls when touching certain physics props.
-* Improved footstep consistency
+* Footstep audio now plays consistently between crouching, walking, and aiming. Movement speeds are unchanged.
 * Fixed an issue where footsteps would play on the wrong players or be missing entirely.
 * Fixed dead players making footstep sounds
-* Fixed issues related to players and water
-* Fixed shooting canceling out aim punch when view kick is disabled
-* Fixed vision mode prediction on high ping
-* Fixed the wrong `FL_ONGROUND` flag on player spawn
-* Turning off the vision mode now plays a sound (only audible to the player)
+* Fixed the issue where sneaking into or out of water would play a splash sound when it should not have
+* Firing your weapon no longer cancels aim punch when you are hit
+* Toggling vision modes is now smoother at high ping, with no screen flicker
+* Fixed players being treated as standing on the ground when they spawn in mid-air or above water. This allowed Recons to super jump before landing.
+*  Vision mode sounds, including a new sound when you turn vision off, and the ghost pickup sound now play on their own audio channels, so other sounds do not cut them off
 * Added a separate sound channel for vision sounds
-* The distance from the cap zone is now shown as the distance from the cap radius rather than the origin
+* The distance shown to a capture zone is now measured to its edge, not to its center
 * Fixed an exploit where pressing reload while sprinting refilled the Tachi or Milso in 0.6 seconds, with no animation, instead of the full 2.1 seconds.
 * Fixed players stacking on the same spawn at match start
 * Fixed the ghost pickup sound not playing on its own special channel
 * Player's momentum is now carried into their ragdoll when dead
-* Few animation related fixes 
 * Various fixes and improvements
 
 * Added configurable class limits. These are set to "no limit" by default.
