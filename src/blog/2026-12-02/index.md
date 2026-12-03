@@ -49,7 +49,8 @@ author(s): kinoko
 
 * Added new server side commands for restoring XP and score of players and teams
 * Added a debugging cheat cvar `sv_neo_wep_xp_override` for testing XP-gated weapon behavior without grinding XP
-* Added a server-side experimental timing based jump buffer command. Disabled by default
+* Experimental: Added timing-based jump buffering cvar.
+  * `sv_neo_jumpbuffer` (Default: 0) 
 
 ## Gamemode fixes/changes/additions
 * Added the Attack/Defend gamemode. Team-based gamemode where the attackers win by capturing the ghost or eliminating the defenders whilst defenders win by eliminating the attackers or by timeout. 
