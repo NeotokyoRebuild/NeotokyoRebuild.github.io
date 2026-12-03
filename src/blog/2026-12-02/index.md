@@ -29,7 +29,7 @@ author(s): kinoko
 * Turning off the vision mode now plays a sound (only audible to the player)
 * Added a separate sound channel for vision sounds
 * The distance from the cap zone is now shown as the distance from the cap radius rather than the origin
-* Fixed a reload exploit related to the Tachi and Milso
+* Fixed an exploit where pressing reload while sprinting refilled the Tachi or Milso in 0.6 seconds, with no animation, instead of the full 2.1 seconds.
 * Fixed players stacking on the same spawn at match start
 * Fixed the ghost pickup sound not playing on its own special channel
 * Player's momentum is now carried into their ragdoll when dead
