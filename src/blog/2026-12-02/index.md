@@ -37,11 +37,10 @@ author(s): kinoko
 * Few animation related fixes 
 * Various fixes and improvements
 
-* Added configurable class limits. These are off by default.
-
-* `sv_neo_class_limit_recon` - Maximum number of Recon class players per team. Class is completely disabled if set to 0. (Default: -1)
-* `sv_neo_class_limit_assault` - Maximum number of Assault class players per team. Class is completely disabled if set to 0. (Default: -1)
-* `sv_neo_class_limit_support` - Maximum number of Support class players per team. Class is completely disabled if set to 0. (Default: -1)
+* Added configurable class limits. These are set to "no limit" by default.
+  * `sv_neo_class_limit_recon` - Maximum number of Recon class players per team. (Default: -1)
+  * `sv_neo_class_limit_assault` - Maximum number of Assault class players per team. (Default: -1)
+  * `sv_neo_class_limit_support` - Maximum number of Support class players per team. (Default: -1)
 
 * Added hitbox group penetration. Off by default.
 
