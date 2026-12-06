@@ -11,6 +11,7 @@ author(s): kinoko, sunmachine, rain
 * [GitHub Issues (Bug reports and feature requests)](https://github.com/NeotokyoRebuild/neo/issues)
 
 ## Gameplay fixes/changes/additions
+
 * Weapons can now be picked up by pressing the use key
 * Weapons are now reloaded at the last reload click instead of them being reloaded only when the animation is fully finished. This diverts from parity.
 * Smokes no longer obscure vision in thermal vision more than they do in OGNT
@@ -34,15 +35,12 @@ author(s): kinoko, sunmachine, rain
 * Fixed the ghost pickup sound not playing on its own special channel
 * Player's momentum is now carried into their ragdoll when dead
 * Various fixes and improvements
-
 * Added configurable class limits. These are set to "no limit" by default.
   * `sv_neo_class_limit_recon` - Maximum number of Recon class players per team. (Default: -1)
   * `sv_neo_class_limit_assault` - Maximum number of Assault class players per team. (Default: -1)
   * `sv_neo_class_limit_support` - Maximum number of Support class players per team. (Default: -1)
-
 * Experimental: Added hitbox group penetration. Off by default.
   * `sv_neo_hitboxgroup_pen` hitbox group penetration. Shots that hit an arm or leg can now continue into the head, chest, or stomach behind it. (Default: 0)
-
 * Added new server side commands for restoring XP and score of players and teams: `sv_neo_restore_xp`, `sv_neo_restore_session`, `sv_neo_restore_round_snapshot`
 * Removed `sv_neo_score_set_jinrai` and `sv_neo_score_set_nsf`
 * Added a debugging cheat cvar `sv_neo_wep_xp_override` for testing XP-gated weapon behavior without grinding XP
