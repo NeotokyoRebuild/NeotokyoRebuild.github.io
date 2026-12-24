@@ -3,7 +3,7 @@ summary: Release notes for NEOTOKYO;REBUILD Beta v37.0 to Beta 38.0
 author(s): kinoko
 
 
-# Beta v37.0 to Beta v38.0 Release Notes
+# Beta v37.0 to Beta v38.0 Release Notes - TF2 SDK update
 2026-12-25 kinoko
 
 * [Download v38.0-beta build](https://github.com/NeotokyoRebuild/neo/releases/tag/v38.0-beta)
