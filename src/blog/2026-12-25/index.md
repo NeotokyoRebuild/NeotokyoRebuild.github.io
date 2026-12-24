@@ -22,7 +22,7 @@ On December 16th, Valve released an update to the Source SDK. We have now re-syn
   * `sv_neo_deadstrafe_extension` - When not using the classic (random) style, this can be used to extend the deadstrafe period by a fixed amount for a more consistent feel. (Default: 0.15)
   * Subject to change: Added a configurable clientside commands for viewkick
     * Viewkick also no longer has effect on where the bullets land
-  * `cl_neo_viewkick_strength` - Strenght of the viewkick. Can also be changed in the options menu (Default: 0.2)
+  * `cl_neo_viewkick_strength` - Strength of the viewkick. Can also be changed in the options menu (Default: 0.2)
 * SRS bolt timing is now parity with OGNT
 * Grenades can now be thrown as soon as the pin pulling animation finishes. This matches closer to parity with OGNT.
 * The height of a jump after crouch tapping is now the same as in OGNT
@@ -35,7 +35,7 @@ On December 16th, Valve released an update to the Source SDK. We have now re-syn
 * Added configurable commands related to the deathcam length and its fade. In respawn based modes (TDM, DM), this also acts as the respawn delay
   * `sv_neo_death_animation_time` - The length of the deathcam, can be set from 0.01 to 60. (Default: 6)
   * `sv_neo_death_blackout_time` - The length of the full blackout at the end of the deathcam, can be set from 0 to 60 (Default: 1.5)
-  * `sv_neo_death_fadein_time` - The lenght of the fade back in after the death cam, can be set from 0 to 10 (Default: 1.5)
+  * `sv_neo_death_fadein_time` - The length of the fade back in after the death cam, can be set from 0 to 10 (Default: 1.5)
 
 ## Bot fixes/changes/additions
 * Bots no longer roam around nearby spawn points in JGR
