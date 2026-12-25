@@ -31,6 +31,8 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-slim
     steps:
+      - name: Update
+        run: sudo apt update
       - name: Install deps
         run: sudo apt install --no-install-recommends lowdown imagemagick
       - name: Checkout
